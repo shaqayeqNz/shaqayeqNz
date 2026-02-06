@@ -1,5 +1,8 @@
-## Hi there 👋
 
+- 🎓 B.Sc. in Physics – University of Tehran  
+- 🤖 Currently learning Artificial Intelligence and Machine Learning  
+- 🧬 Interested in Bioinformatics and Medical Data Analysis
+- 📫 How to reach me: nezami0.sh@gmail.com
 <!--
 **shaqayeqNz/shaqayeqNz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
